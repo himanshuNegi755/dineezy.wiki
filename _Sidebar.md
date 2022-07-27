@@ -1,2 +1,2 @@
 - [Restaurant](https://github.com/himanshuNegi755/dineezy/wiki/Restaurant)
-- [Customer]()
+- [Customer](https://github.com/himanshuNegi755/dineezy/wiki/Customer)
