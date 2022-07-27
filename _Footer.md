@@ -1,0 +1,1 @@
+[![dineezy - contact us](https://github.com/himanshuNegi755/dineezy/blob/master/client/src/images/dineezyLogo.svg)](mailto:thekatohome@gmail.com)
